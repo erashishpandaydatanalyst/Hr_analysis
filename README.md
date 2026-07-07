@@ -5,7 +5,7 @@ Employee attrition is one of the biggest challenges for any organization because
 The company wants to understand:
 
 Why employees are leaving
-Which departments / job roles are most affected
+Which departments/job roles are most affected
 What employee groups are showing high attrition
 How salary, age, education, and years at company influence attrition
 What actions HR and management should take to reduce attrition
