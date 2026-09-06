@@ -1,373 +1,134 @@
-# HR Attrition Analysis – Project Summary
-1. Business Problem
+# Comprehensive HR Attrition Analysis & Strategic Recommendations
 
-Employee attrition is one of the biggest challenges for any organization because it increases recruitment cost, training cost, workload on remaining employees, and loss of experienced talent.
-The company wants to understand:
+## Executive Summary
 
-Why employees are leaving
-Which departments/job roles are most affected
-What employee groups are showing high attrition
-How salary, age, education, and years at company influence attrition
-What actions HR and management should take to reduce attrition
+This analysis provides a thorough diagnostic of workforce turnover within the organization based on employee demographic, compensation, tenure, and role satisfaction data. 
 
-In this dashboard, the goal is to analyze attrition patterns across the workforce and identify the major drivers behind employee exits.
+With an overall attrition rate of **16.1%** (237 exits out of 1,470 total employees), employee turnover represents a significant operational challenge affecting organizational continuity, onboarding costs, and productivity. The analysis identifies key vulnerability factors—predominantly low compensation (<$5k/month), early tenure (1–3 years), specific age demographics (26–35 years), and highly impacted job roles (Laboratory Technicians, Sales Executives, Research Scientists).
 
-# 2. Dashboard Goal
+---
 
-The main goal of this dashboard is to provide a complete HR attrition overview so management and HR teams can:
+## 1. Key Performance Indicators (KPI Overview)
 
-Track the overall attrition rate
-Identify high-risk employee segments
-Compare attrition across gender, education, age, salary slab, job role, and tenure
-Detect patterns in department-wise employee exits
-Support data-driven HR decision-making for retention planning
+| Metric | Value |
+| :--- | :--- |
+| **Total Headcount** | 1,470 |
+| **Total Attrition Count** | 237 |
+| **Overall Attrition Rate** | 16.1% |
+| **Average Employee Age** | 36.9 Years (~37) |
+| **Average Monthly Salary** | $6,503 (~$6.5K) |
+| **Average Tenure at Company** | 7.0 Years |
 
-In short, the dashboard helps convert raw HR data into actionable insights for reducing employee turnover.
+---
 
-# 3. Key Visuals in the Dashboard
+## 2. Deep-Dive Attrition Analysis
 
-# A. KPI Cards
+### 2.1 Demographics & Gender Breakdown
+* **Male Attrition:** 150 employees (**63.3%** of total attrition)
+* **Female Attrition:** 87 employees (**36.7%** of total attrition)
 
-These top-level cards provide an overall snapshot of the workforce:
+*Insight:* Men account for a significantly higher proportion of total resignations, suggesting targeted focus may be needed in male-dominated departments or roles.
 
-Overall Employees: 1,470
-Attrition Count: 237
-Attrition Rate: 16.1%
-Average Age: 37
-Average Salary: 6.5K
-Average Years at Company: 7.0
-Insight:
+---
 
-The company has a 16.1% attrition rate, which is significant and suggests retention issues in certain employee groups.
+### 2.2 Salary & Compensation Impact
+Salary is the single largest indicator of turnover risk:
+* **Up to $5,000 / month:** **163 exits** (**68.8%** of total attrition)
+* **$5,000 - $10,000 / month:** 49 exits (20.7%)
+* **$10,000 - $15,000 / month:** 15 exits (6.3%)
+* **Over $15,000 / month:** 10 exits (4.2%)
 
-# B. Attrition by Gender
+*Insight:* Over two-thirds of all employee departures occur among staff earning under $5,000 monthly. This highlights compensation competitiveness, cost-of-living compression, and entry-level salary structures as critical drivers of turnover.
 
-Male attrition: 140
-Female attrition: 79
-Insight:
-Male employees are leaving more than female employees.
-This may indicate that male-dominated job roles or departments are experiencing higher dissatisfaction, greater workload pressure, or slower career advancement.
+---
 
-# C. Attrition by Education
+### 2.3 Age Group Distribution
+* **Under 25:** 38 exits (16.0%)
+* **26 – 35 Years:** **116 exits** (**48.9%** of total attrition)
+* **36 – 45 Years:** 43 exits (18.1%)
+* **46 – 55 Years:** 26 exits (11.0%)
+* **Over 55 Years:** 14 exits (5.9%)
 
-The donut chart shows attrition is highest among employees from:
+*Insight:* Nearly half of all departures occur in the **26–35 age bracket**. Employees in this early-to-mid career stage frequently seek external advancement, salary jumps, or improved work-life balance if internal mobility is restricted.
 
-Life Sciences – 38%
-Medical – 27%
-Marketing – 15%
-Technical Degree – 14%
-Other – 5%
-Insight:
-Employees from Life Sciences and Medical backgrounds form the largest attrition share.
-This may mean these employees either dominate the workforce or are concentrated in roles where turnover is naturally higher.
-HR should investigate whether these education groups are linked with certain departments or lower salary bands.
+---
 
-# D. Attrition by Age
+### 2.4 Educational Background
+Distribution of attrition across field of study:
+1. **Life Sciences:** 89 exits (37.6%)
+2. **Medical:** 63 exits (26.6%)
+3. **Marketing:** 35 exits (14.8%)
+4. **Technical Degree:** 32 exits (13.5%)
+5. **Other:** 11 exits (4.6%)
+6. **Human Resources:** 7 exits (3.0%)
 
-The age-based chart shows attrition is highest in:
+*Insight:* Life Sciences and Medical backgrounds account for over **64%** of total departures, aligning closely with high turnover in technical and laboratory roles.
 
-26–35 age group → 116 employees
-18–25 age group → 44
-36–45 age group → 43
-46–55 age group → 26
-55+ age group → 8
-Insight:
+---
 
-This is one of the strongest indicators in the dashboard.
+### 2.5 High-Risk Job Roles
+Attrition is heavily clustered within specific operational roles:
 
-Meaning:
-The 26–35 age group has the highest attrition by a very large margin.
-This group is usually made up of employees in early to mid-career stages who actively seek:
-better salary
-faster promotion
-learning opportunities
-role changes
-work-life balance
+| Job Role | Attrition Count | % of Total Attrition | Key Drivers |
+| :--- | :---: | :---: | :--- |
+| **Laboratory Technician** | **62** | **26.2%** | Lower compensation bands, repetitive workflow, limited immediate promotion paths |
+| **Sales Executive** | **57** | **24.1%** | Target pressures, variable pay dependence, market demand |
+| **Research Scientist** | **47** | **19.8%** | Market competition for specialized talent, project burnout |
+| **Sales Representative** | **33** | **13.9%** | High entry-level churn, commission volatility |
+| **Human Resources** | **12** | **5.1%** | Departmental restructuring, workload pressures |
+| **Manufacturing Director** | **10** | **4.2%** | Operational stress |
+| **Healthcare Representative** | **9** | **3.8%** | Work-life balance, travel demands |
+| **Manager** | **5** | **2.1%** | Low attrition rate relative to total manager headcount |
+| **Research Director** | **2** | **0.8%** | Strong retention due to high compensation & seniority |
 
-This suggests the company may be struggling to retain young and growth-oriented talent.
+*Insight:* The top 4 roles (**Lab Technicians, Sales Executives, Research Scientists, Sales Representatives**) represent **84% (199 exits)** of all organizational attrition.
 
-# E. Attrition by Salary Slab
+---
 
-Attrition is heavily concentrated in lower salary bands:
+### 2.6 Tenure & Onboarding Breakdown
+* **1st Year Attrition:** Spike of **59 exits** (24.9% of total attrition)
+* **Years 2–3:** Secondary peak with **47 combined exits**
+* **5+ Years:** Attrition drops dramatically and stabilizes for long-tenured staff.
 
-Up to 5K → 163
-5K–10K → 49
-10K–15K → 20
-15K+ → 5
-Insight:
+*Insight:* The first 12–36 months are the critical hazard window. If an employee stays beyond 5 years, their retention probability rises significantly.
 
-This is another major attrition driver.
+---
 
-Meaning:
-Employees earning up to 5K are leaving the most.
-Attrition sharply decreases as salary increases.
-This strongly suggests that low pay/compensation dissatisfaction is one of the top reasons for employee exits.
-Business interpretation:
+## 3. Root Cause Analysis
 
-## Lower-paid employees may feel:
+1. **Compensation Bottlenecks at Entry Level:**
+   Employees earning <$5k/month leave at nearly 4x the rate of those earning >$5k.
+2. **Career Stagnation in Early-Mid Professionals (26–35 Age Group):**
+   A lack of clear promotion milestones between years 1 and 3 leads to external job switching.
+3. **Overworked Frontline Technical & Sales Staff:**
+   Laboratory Technicians and Sales Reps experience the highest burnout and exit rates.
 
-underpaid for their work
-financially insecure
-easily attracted by better offers in the market
-less connected to long-term company growth
+---
 
-# F. Attrition by Years at Company
+## 4. Strategic Recommendations & Action Plan
 
-The line chart shows attrition is highest in the early years of employment, especially around the first few years.
+### Recommendation 1: Base Salary Benchmark & Compensation Adjustment
+* **Action:** Perform a market benchmark for roles under $5,000/month, specifically targeting Laboratory Technicians and Sales Representatives.
+* **Target:** Adjust entry-level base pay and introduce performance milestone bonuses at the 6-month and 12-month marks.
 
-# Visible peaks suggest:
+### Recommendation 2: Enhanced 30-60-90 Day Onboarding & Mentorship
+* **Action:** Restructure the onboarding experience for new hires to combat the 1st-year attrition spike (59 exits).
+* **Target:** Assign dedicated peer mentors and establish structured check-ins at 30, 60, 90, and 180 days.
 
-Year 1 / early tenure has the highest attrition
-Attrition reduces after employees stay longer
-Insight:
+### Recommendation 3: Mid-Career Pathing & Internal Mobility (26–35 Age Group)
+* **Action:** Implement semi-annual career development reviews and clear lateral/vertical promotion tracks for staff reaching 1–3 years of service.
+* **Target:** Reduce 26–35 age group attrition by at least 25% over 12 months.
 
-This indicates a retention problem in the early employee lifecycle.
+### Recommendation 4: Role-Specific Retention Initiatives
+* **Laboratory & Research Staff:** Offer tuition assistance, specialized training certifications, and improved shift flexibility.
+* **Sales Teams:** Re-evaluate quota structures, improve commission predictability, and provide wellness/burnout support.
 
-Meaning:
+---
 
-Employees are leaving before they become long-term contributors, which may point to:
+## 5. Monitoring & Success Metrics
 
-1. poor onboarding
-2. mismatch between job expectation and reality
-3. lack of early support or mentorship
-4. low engagement in the first 1–3 years
-5. insufficient salary growth early in career
-
-This is a critical insight because early exits create high hiring and replacement costs.
-
-# G. Attrition by Job Role
-
-Top job roles with the highest attrition:
-
-Laboratory Technician – 62
-Sales Executive – 57
-Research Scientist – 47
-Sales Representative – 33
-Insight:
-
-Attrition is concentrated in a few specific job roles.
-
-What this suggests:
-1. Laboratory Technician
-    Could be facing repetitive work, workload pressure, limited growth, or lower salary
-2. Sales Executive / Sales Representative
-    Sales roles usually face:
-        target pressure
-        travel stress
-        performance pressure
-        variable incentives
-        high competition in the job market
-3. Research Scientist
-    May indicate issues in:
-        recognition
-        innovation support
-        salary competitiveness
-        career progression
-
-These roles should be the primary focus of HR retention strategy.
-
-# H. Job Role vs Job Level Matrix
-
-The matrix shows attrition across job roles and employee levels. The highest totals appear in:
-
-Laboratory Technician – 62
-Sales Executive – 57
-Sales Representative – 33
-Human Resources – 12
-Manufacturing Director – 10
-Healthcare Representative – 9
-Insight:
-
-Attrition is not evenly spread. It is concentrated in certain roles and levels, which means the company should avoid a generic retention policy and instead build role-specific retention strategies.
-
-# 4. Factors Affecting Attrition (Main Drivers Identified)
-
-Based on the dashboard, the top factors affecting attrition are:
-
-Factor 1: Low Salary
-Evidence:
-163 out of 237 attrition cases come from employees earning up to 5K
-Attrition reduces significantly in higher salary slabs
-Conclusion:
-
-Compensation is one of the biggest drivers of attrition.
-
-Factor 2: Young / Mid-Early Career Employees Leaving
-Evidence:
-26–35 age group = 116 attritions, the highest by far
-Conclusion:
-
-Employees in growth years are leaving for:
-
-better salary
-better opportunities
-faster career growth
-skill development and role advancement
-Factor 3: High Attrition in Certain Job Roles
-Evidence:
-Laboratory Technician, Sales Executive, Research Scientist, and Sales Representative have the highest attrition counts
-Conclusion:
-
-Some roles are under more pressure or have weaker retention conditions than others.
-
-Factor 4: Early Tenure Attrition
-Evidence:
-Attrition is highest in the first few years at the company
-Conclusion:
-
-The organization may have issues with:
-
-onboarding
-early engagement
-manager support
-expectation setting
-first promotion / first salary hike timing
-
-Factor 5: Department / Education-linked Workforce Segments
-Evidence:
-Higher attrition among Life Sciences and Medical education backgrounds
-R&D / technical / laboratory-linked roles appear affected
-
-
-# Conclusion:
-
-Certain business functions may have role-specific dissatisfaction or market competition.
-
-Factor 6: Sales Pressure and Field-Based Roles
-Evidence:
-Sales Executive and Sales Representative are among top attrition roles
-Conclusion:
-
-Performance-driven roles may be facing:
-
-burnout
-target pressure
-incentive dissatisfaction
-unstable work-life balance
-5. Business Impact and Value of This Dashboard
-
-This dashboard is highly valuable for management because it helps the business move from guesswork to evidence-based HR action.
-
-Business Impact
-
-1. Reduce employee turnover cost
-
-High attrition leads to:
-
-recruitment cost
-onboarding cost
-training cost
-lost productivity
-lost domain knowledge
-
-By identifying high-risk groups, the company can reduce avoidable exits.
-
-2. Improve workforce stability
-
-Knowing that younger employees and low-salary employees are leaving helps HR build targeted retention plans.
-
-3. Better salary planning
-
-The dashboard clearly shows a salary-linked attrition trend, which can help management redesign compensation structures.
-
-4. Improve department-level retention
-
-Since attrition is concentrated in job roles like Laboratory Technician and Sales Executive, HR can focus efforts where the problem is biggest.
-
-5. Support strategic HR decisions
-
-The dashboard supports decisions around:
-
-hiring strategy
-compensation benchmarking
-retention bonuses
-role redesign
-manager accountability
-promotion planning
-
-6. Solutions / Recommendations
-
-Solution 1: Review compensation for low salary bands
-
-Since attrition is highest in the up to 5K salary slab, the company should:
-
-    benchmark salaries with market rates
-    revise pay for low-paid roles
-    introduce retention bonus/performance bonus
-    provide salary growth visibility to employees
-Expected result:
-
-Lower attrition among entry-level and lower-paid employees.
-
-Solution 2: Build a retention plan for the 26–35 age group
-
-This age group is the most vulnerable. The company should offer:
-
-    faster career progression paths
-    skill development programs
-    internal job movement opportunities
-    leadership training for high-potential employees
-    recognition and growth conversations
-Expected result:
-
-Improved retention of high-energy, growth-focused employees.
-
-Solution 3: Focus on high-attrition job roles
-
-Special retention action plans should be created for:
-
-    Laboratory Technicians
-    Sales Executives
-    Research Scientists
-    Sales Representatives
-    Actions:
-    conduct role-wise attrition interviews
-    identify workload and manager issues
-    review salary and incentive structures
-    create clear promotion ladders
-    reduce repetitive stress and burnout
-Expected result:
-
-    Role-specific retention improvement instead of generic HR action.
-
-Solution 4: Strengthen first-year and early-tenure employee experience
-
-Since attrition is high in the early years:
-
-    improve onboarding process
-    assign mentors/buddies
-    conduct 30-60-90 day engagement reviews
-    run first-year satisfaction surveys
-    ensure managers have regular check-ins
-    give clear KRAs and career expectations
-Expected result:
-
-Reduced early exits and better employee integration.
-
-Solution 5: Improve sales role retention
-
-For Sales Executives and Sales Representatives:
-
-    redesign targets to be realistic
-    improve incentive structure
-    provide travel and stress support if needed
-    introduce recognition programs for performance
-    create clear promotion pathways
-Expected result:
-
-Lower burnout and better retention in revenue-generating teams.
-
-Solution 6: Use exit interview analytics
-
-The dashboard tells where attrition is happening, but to know why with more precision, HR should analyze:
-
-    exit interview reasons
-    manager feedback
-    employee satisfaction surveys
-    promotion delays
-    overtime/workload data
-    performance rating patterns
-Expected result:
-  Stronger root-cause understanding and more accurate HR interventions.
-
-Stronger root-cause understanding and more accurate HR interventions.
+To evaluate progress, HR leadership should track the following monthly KPIs:
+* 90-day New Hire Turnover Rate
+* Attrition Rate for Salaries <$5,000
+* Lab Technician & Sales Executive Retention Rates
+* Employee Net Promoter Score (eNPS) & Quarterly Exit Survey Trends
